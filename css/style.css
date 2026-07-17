@@ -1,0 +1,109 @@
+.padding {
+  padding-top: 16px;
+  padding-left: 15px;
+  padding-right: 36px;
+}
+.padding-3 {
+  padding-top: 12px;
+  padding-left: 7px;
+  padding-right: 16px;
+  padding-bottom: 11px;
+}
+.c-orange {
+  color: rgb(255 105 0);
+}
+.c-yellow {
+  background-color: rgb(255 237 212) !important;
+}
+.c-bink {
+  color: rgb(230 0 118);
+}
+.bg-bink {
+  background-color: rgba(230, 0, 119, 0.294);
+}
+.bg-red {
+  background-color: rgb(252 69 45);
+}
+.bg-orange-2 {
+  background-color: rgba(249, 215, 105, 0.129) !important;
+}
+.bg-orange {
+  background-color: rgb(255 105 0) !important;
+}
+.b-orange {
+  border-color: rgb(243, 50, 6) !important ;
+}
+.bg-big {
+  background-color: rgb(255 251 234);
+}
+.width {
+  width: 87% !important;
+}
+.image {
+  width: 100%;
+  height: 100%;
+  background-image: url(../images/image1\ \(11\).jpg);
+  background-position: center center;
+  background-size: cover;
+}
+.image-2 {
+  background-image: url(../images/image1\ \(16\).jpg);
+}
+.image-3 {
+  background-image: url(../images/image1\ \(17\).jpg);
+}
+.image-4 {
+  background-image: url(../images/image1\ \(18\).jpg);
+}
+.image-5 {
+  background-image: url(../images/image1\ \(19\).jpg);
+}
+.image-6 {
+  background-image: url(../images/image1\ \(20\).jpg);
+}
+.image-7 {
+  background-image: url(../images/image1\ \(21\).jpg);
+}
+.corner {
+  top: 3%;
+  left: 4%;
+}
+.corner-2 {
+  bottom: 4%;
+  left: 6%;
+}
+.padding-2 {
+  padding-top: 17px;
+  padding-left: 15px;
+  padding-right: 30px;
+  padding-bottom: 17px;
+}
+
+.nav-tabs .nav-link {
+  color: rgb(121, 120, 120) !important;
+  border: none !important;
+}
+.nav-tabs .nav-link:hover {
+  color: rgb(31, 31, 31);
+}
+.nav-tabs .nav-link.active {
+  color: rgb(252 69 45) !important;
+  border-bottom: 2px solid rgb(252 69 45) !important;
+}
+.color {
+  background: linear-gradient(135deg, #f67953 0%, #d33c17 100%) !important;
+  transition: all 0.5s;
+}
+.color:hover {
+  background-color: rgb(211, 60, 23);
+  transform: scale(1.1);
+}
+.hover-1:hover {
+  background-color: rgba(246, 121, 83, 0.467) !important;
+}
+.hover-2:hover {
+  color: rgb(252 69 45) !important;
+}
+.cursor {
+  cursor: pointer !important;
+}
